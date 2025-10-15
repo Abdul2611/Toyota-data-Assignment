@@ -1,0 +1,1 @@
+This repository contains my data analysis assignment focused on Toyota vehicle data. The main goal of this project is to explore, clean, and analyze the dataset to extract meaningful insights and understand the factors that influence car prices.
